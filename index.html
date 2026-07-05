@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yuriana Cantillo — Desarrolladora de Software & Analista de Datos</title>
+<meta name="description" content="Portafolio de Yuriana Cantillo Sabalza — Desarrolladora de Software, Analista de Datos y Desarrolladora Power Platform.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+<!-- Hoja de estilos, separadas por responsabilidad -->
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+<div id="scrollProgress"></div>
+
+<!-- ============ NAVBAR ============ -->
+<header>
+  <nav>
+    <a href="#inicio" class="logo">
+      <div class="logo-badge">Y</div>
+      Yuriana
+    </a>
+    <div class="nav-links" id="navLinks"></div>
+    <div class="nav-right">
+      <div class="lang-toggle">
+        <button data-lang="es" onclick="setLang('es')">ES</button>
+        <button data-lang="en" class="active" onclick="setLang('en')">EN</button>
+      </div>
+      <a href="Yuryana_Cantillo_Resumen.pdf" id="cvLink" class="btn" target="_blank" rel="noopener">CV</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menú"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu"></div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section id="inicio">
+  <div class="glow glow-float" style="width:500px;height:500px;top:-160px;left:-160px;"></div>
+  <div class="glow" style="width:400px;height:400px;bottom:0;right:0;opacity:.2;"></div>
+  <div class="wrap hero-grid">
+    <div class="photo-wrap hero-photo-enter">
+      <div class="ring">
+        <div class="photo-inner" id="photoInner">👩‍💻</div>
+      </div>
+    </div>
+    <div class="hero-text hero-text-enter">
+      <p class="eyebrow" id="heroHello">✨ ¡Hola! Soy</p>
+      <h1 id="heroName">Yuriana Cantillo</h1>
+      <div class="role-cycle"><span id="roleText">Desarrolladora de Software</span><span class="cursor"></span></div>
+      <p class="tagline" id="heroTagline"></p>
+      <div class="hero-actions">
+        <a href="#proyectos" class="btn" id="heroCta">Ver Proyectos →</a>
+        <a href="#" class="icon-btn" id="heroGithub" target="_blank" rel="noopener" title="GitHub"></a>
+        <a href="#" class="icon-btn" id="heroLinkedin" target="_blank" rel="noopener" title="LinkedIn"></a>
+        <a href="#" class="icon-btn" id="heroTiktok" target="_blank" rel="noopener" title="TikTok"></a>
+      </div>
+      <div class="stats" id="heroStats"></div>
+    </div>
+  </div>
+  <div class="scroll-hint">↓</div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="sobre-mi">
+  <div class="wrap">
+    <span class="label" id="aboutLabel" data-reveal></span>
+    <h2 class="section-title" id="aboutTitle" data-reveal>Sobre mí</h2>
+    <div class="about-grid">
+      <div class="about-text" id="aboutText" data-reveal></div>
+      <div class="timeline" id="timeline" data-reveal-group></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TECH ============ -->
+<section id="tecnologias">
+  <div class="wrap">
+    <span class="label" id="techLabel" data-reveal></span>
+    <h2 class="section-title" id="techTitle" data-reveal>Tecnologías</h2>
+    <div class="tech-grid" id="techGrid"></div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section id="proyectos">
+  <div class="wrap">
+    <div class="projects-head">
+      <div>
+        <span class="label" id="projLabel" data-reveal></span>
+        <h2 class="section-title" id="projTitle" style="margin-bottom:0;" data-reveal>Proyectos</h2>
+      </div>
+      <div class="filters" id="filters"></div>
+    </div>
+    <div class="project-grid" id="projectGrid" data-reveal-group></div>
+  </div>
+</section>
+
+<!-- ============ CERTIFICATIONS ============ -->
+<section id="certificaciones">
+  <div class="wrap">
+    <span class="label" id="certLabel" data-reveal></span>
+    <h2 class="section-title" id="certTitle" data-reveal>Certificaciones</h2>
+    <div class="cert-list" id="certList" data-reveal-group></div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contacto">
+  <div class="wrap">
+    <div class="contact-panel" data-reveal>
+      <div class="glow" style="width:300px;height:300px;top:-80px;right:-80px;opacity:.2;"></div>
+      <div class="contact-grid">
+        <div>
+          <span class="label" id="contactLabel"></span>
+          <h2 class="section-title" id="contactTitle" style="margin-bottom:16px;"></h2>
+          <p id="contactLead" style="color:var(--muted);"></p>
+          <div class="contact-info" id="contactInfo"></div>
+          <div class="contact-social" id="contactSocial"></div>
+        </div>
+        <div id="contactFormWrap">
+          <form onsubmit="handleContactSubmit(event)">
+            <input required id="fNombre" name="name" type="text">
+            <input required id="fEmail" name="email" type="email">
+            <textarea required id="fMensaje" name="message" rows="3"></textarea>
+            <button type="submit" class="btn" id="fSubmit" style="justify-content:center;"></button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-row">
+    <div style="display:flex;align-items:center;gap:8px;">
+      <div class="logo-badge" style="width:28px;height:28px;font-size:12px;">Y</div>
+      <span style="font-size:14px;font-weight:500;" id="footerName">Yuriana Cantillo</span>
+    </div>
+    <div class="footer-social" id="footerSocial"></div>
+    <p class="footer-copy" id="footerCopy"></p>
+  </div>
+</footer>
+
+<!-- ============ PROJECT DETAIL MODAL ============ -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal-box" id="modalBox"></div>
+</div>
+
+<!-- ============ CERTIFICATE LIGHTBOX ============ -->
+<div class="modal-overlay" id="certLightboxOverlay" onclick="if(event.target===this) closeCertLightbox()">
+  <div class="lightbox-box">
+    <button class="modal-close" onclick="closeCertLightbox()">✕</button>
+    <img id="certLightboxImg" src="" alt="">
+  </div>
+</div>
+
+<!-- Scripts: datos primero, luego utilidades, luego el motor de render -->
+<script src="js/data.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/animations.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+/* =========================================================
+   BASE — variables, reset, tipografía
+   ========================================================= */
+:root {
+  --bg: #0A0A0F;
+  --bg-alt: #0D0D14;
+  --panel: #121218;
+  --border: rgba(255, 255, 255, 0.1);
+  --border-hover: rgba(233, 20, 124, 0.5);
+
+  --fucsia: #E9147C;
+  --fucsia-light: #FF63B8;
+  --blue: #3E7CFF;
+
+  --text: #F3F1F5;
+  --muted: #9A96A6;
+  --muted-soft: rgba(255, 255, 255, 0.3);
+
+  --grad: linear-gradient(135deg, #FF63B8, #E9147C);
+  --grad-soft: linear-gradient(135deg, rgba(255,99,184,0.15), rgba(233,20,124,0.15));
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+h1, h2, h3 { font-family: var(--font-display); }
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+button { font-family: inherit; cursor: pointer; }
+
+::selection { background: var(--fucsia); color: white; }
+
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: var(--fucsia); }
+
+:focus-visible {
+  outline: 2px solid var(--fucsia-light);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.wrap {
+  max-width: 1152px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.grad-text {
+  background: var(--grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+section { padding: 120px 0; position: relative; }
+@media (max-width: 768px) { section { padding: 80px 0; } }
+
+.label {
+  color: var(--fucsia-light);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  display: block;
+}
+
+.section-title {
+  font-size: 34px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 40px;
+  letter-spacing: -0.02em;
+}
+@media (max-width: 600px) { .section-title { font-size: 28px; } }
+
+.glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.28;
+  background: radial-gradient(circle, #FF63B8 0%, #E9147C 45%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Íconos: ahora se insertan como SVG inline (ver js/icons.js).
+   fill: currentColor hace que cada ícono tome el color de su contenedor,
+   así que basta con cambiar "color" en CSS para recolorearlo. Esto
+   funciona en el 100% de los navegadores, a diferencia de la técnica
+   anterior (mask-image) que dependía del navegador. */
+.icon-mask {
+  display: inline-block;
+  width: 22px;
+  height: 22px;
+  fill: currentColor;
+  color: var(--muted);
+  flex-shrink: 0;
+  transition: color 0.25s var(--ease);
+}
+
+.platform-badge {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.platform-badge .icon-mask {
+  width: 18px;
+  height: 18px;
+}

@@ -1,0 +1,3 @@
+Sube tu foto de perfil a esta carpeta con el nombre exacto: foto-perfil.jpg
+(cuadrada, mínimo 640x640px se ve mejor).
+Borra este archivo de texto después.

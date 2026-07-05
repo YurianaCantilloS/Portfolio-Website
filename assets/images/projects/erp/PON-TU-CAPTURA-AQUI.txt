@@ -1,0 +1,2 @@
+Sube la captura de este proyecto a esta carpeta con el nombre: cover.jpg
+Borra este archivo de texto después.
