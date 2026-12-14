@@ -3,6 +3,14 @@
 Portafolio personal en **HTML, CSS y JavaScript puro**. No necesita instalación,
 servidor, ni build. Se abre directamente en el navegador.
 
+## Vista previa
+
+![Portafolio — Yuriana Cantillo con datos de ejemplo](vista-previa.svg)
+
+Vista ilustrada del software basada en su interfaz, con datos de ejemplo.
+
+[Ver proyecto en línea](https://portfolio-website-alpha-black-91.vercel.app)
+
 ## 🚀 Cómo verlo
 
 Haz doble clic en `index.html`. Ya está — se abre en tu navegador.
