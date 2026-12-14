@@ -5,9 +5,9 @@ servidor, ni build. Se abre directamente en el navegador.
 
 ## Vista previa
 
-![Portafolio — Yuriana Cantillo con datos de ejemplo](vista-previa.svg)
+![Portada del portafolio de software y datos de Yuriana Cantillo](vista-real.png)
 
-Vista ilustrada del software basada en su interfaz, con datos de ejemplo.
+Captura de la interfaz en ejecución.
 
 [Ver proyecto en línea](https://portfolio-website-alpha-black-91.vercel.app)
 
